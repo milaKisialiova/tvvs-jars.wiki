@@ -7,4 +7,4 @@
 7. [gherkin-2.12.2.jar](http://central.maven.org/maven2/info/cukes/gherkin/2.12.2/gherkin-2.12.2.jar)
 8. [hamcrest-core-1.3.jar](http://central.maven.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar)
 9. [junit-4.12.jar](http://central.maven.org/maven2/junit/junit/4.12/junit-4.12.jar)
-10. [selenium-server-standalone-3.14.0.jar](https://bit.ly/2AGaYnL)
+10. [selenium-server-standalone-3.141.0.jar](https://bit.ly/2AGaYnL)
